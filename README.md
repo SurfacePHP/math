@@ -5,6 +5,10 @@
 <p align="center"><strong>Render TeX equations on their own or inside Markdown.</strong></p>
 
 <p align="center">
+  <a href="https://packagist.org/packages/surfacephp/math"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/math?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
   <a href="src/Math.php">PHP API</a> ·
