@@ -9,7 +9,8 @@
   <a href="#usage">Usage</a> ·
   <a href="src/Math.php">PHP API</a> ·
   <a href="https://github.com/SurfacePHP/surface/blob/main/docs/plugins.md">Plugin guide</a> ·
-  <a href="LICENSE">MIT</a>
+  <a href="LICENSE">MIT</a> ·
+  <a href="#sponsors">Sponsors</a>
 </p>
 
 ## Installation
@@ -36,3 +37,7 @@ $equation = Math::formula('distance', 'd = \\sqrt{x^2 + y^2}');
 Pass a TeX expression without delimiters. Math::markdown accepts mixed Markdown and formulas.
 
 </details>
+
+## Sponsors
+
+**Fully funded by [Layeron](https://layeron.dev).** · [Open Collective](https://opencollective.com/surfacephp) · [Become a sponsor](https://github.com/SurfacePHP/surface#sponsors)
